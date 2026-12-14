@@ -1,6 +1,6 @@
 # AGENTS.md
 
-> AGENTS.md is the canonical instruction file for AI agents working in this repo; `CLAUDE.md` is a symlink to it. **Edit AGENTS.md** — tools refuse writes through the symlink.
+> AGENTS.md is the canonical instruction file for AI agents working in this repo. There is intentionally no `CLAUDE.md` symlink: with one in place, Claude Code loads the same content a second time when an agent reads AGENTS.md directly.
 
 ## This is a public repository
 
